@@ -1,0 +1,18 @@
+# Core pipeline
+pydantic>=2.6
+numpy>=1.24
+opencv-python>=4.8
+Pillow>=10.0
+pandas>=2.0
+openpyxl>=3.1
+rapidfuzz>=3.0
+python-dotenv>=1.0
+
+# Ingestion (PDF rasterization)
+PyMuPDF>=1.23
+
+# Human review UI
+streamlit>=1.30
+
+# Real VLM backend (optional — only needed when DENTAL_BACKEND=gemini)
+google-genai>=0.3

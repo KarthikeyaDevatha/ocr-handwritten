@@ -103,3 +103,6 @@ outputs/*.md
 
 # Raw training data
 traindatahere/
+
+# Dental pipeline runtime output (DB, crops, audit log, exports)
+dental_data/
